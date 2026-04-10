@@ -1,0 +1,28 @@
+# Binary output
+/bin/
+*.exe
+*.exe~
+
+# Environment files
+.env
+*.env
+!.env.example
+
+# Test artifacts
+*.test
+*.out
+coverage.html
+coverage.out
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# vendor
+vendor/
